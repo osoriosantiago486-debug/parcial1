@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #10c0a9;
+  display: flex;              /* Activamos flexbox */
+  justify-content: center;    /* Centrado horizontal */
+  align-items: center;        /* Centrado vertical */
+  height: 100vh;              /* Toda la altura de la ventana */
+  margin: 0;                  /* Quitamos márgenes por defecto */
+}
+
+section {
+  background: #e6e6e6;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  width: 400px;               /* Tamaño fijo de la tarjeta */
+}
+
+label {
+  display: block;
+  margin: 8px 0 4px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #1c1d1d;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.resultado {
+  font-weight: bold;
+  color: green;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
